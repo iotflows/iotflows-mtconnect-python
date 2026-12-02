@@ -1,0 +1,10 @@
+{
+  "agentUrl": "http://192.168.1.50:5000",
+  "username": "dev_xxxxxxxx",
+  "password": "xxxxxxxx",
+  "machines": {
+    "OKUMA": "Line 10",
+    "Mazak": "Press 4"
+  },
+  "automaticOnly": false
+}
